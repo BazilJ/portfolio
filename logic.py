@@ -1,7 +1,12 @@
 import sqlite3
-from config import DATABASE
+from dotenv import load_dotenv
+import os
 
-skills = [ (_,) for _ in (['Python', 'SQL', 'API', 'Discord'])]
+load_dotenv()
+
+DATABASE = os.getenv('DATABASE')
+
+skills = [ (_,) for _ in (['Python', 'SQL', 'API', 'Discord', 'lainnya'])]
 statuses = [ (_,) for _ in (['Pembuatan Prototipe', 'Dalam Pengembangan', 'Selesai, siap digunakan', 'Diperbarui', 'Selesai, tapi tidak sedang dilanjutkan'])]
 
 class DB_Manager:
